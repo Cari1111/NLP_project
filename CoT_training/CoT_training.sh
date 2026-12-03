@@ -10,8 +10,8 @@
 #SBATCH --time=0-23:59             # Allowed runtime in D-HH:MM
 #SBATCH --gres=gpu:2               # (optional) Requesting type and number of GPUs
 #SBATCH --mem=50G                  # Total memory pool for all cores (see also --mem-per-cpu); exceeding this number will cause your job to fail.
-#SBATCH --output=prints0.4.out       # File to which STDOUT will be written - make sure this is not on $HOME
-#SBATCH --error=errors0.4.err        # File to which STDERR will be written - make sure this is not on $HOME
+#SBATCH --output=recursive2_prints.out       # File to which STDOUT will be written - make sure this is not on $HOME
+#SBATCH --error=recursive2_errors.err        # File to which STDERR will be written - make sure this is not on $HOME
 #SBATCH --mail-type=ALL            # Type of email notification- BEGIN,END,FAIL,ALL
 #SBATCH --mail-user=carina.straub@student.uni-tuebingen.de   # Email to which notifications will be sent
 
@@ -28,8 +28,11 @@ ls $WORK # not necessary just here to illustrate that $WORK is available here
 # - set environment variables
 # - determine commandline arguments for `srun` calls
 
-export IDENTIFIER_STR="CoT_encoder_mp0.4_4eps"
+export IDENTIFIER_STR="CoT_recursive_tfp0.8_6eps" #"CoToptions_encoder_mp0.4_batch32_4eps"
+export EPOCHS=6
 export MASK_PERCENTAGE=0.4
+export TEACHER_FORCING_PERCENTAGE=0.8
+export BATCH_SIZE=1
 
 # Set Conda environment variables
 export XDG_CACHE_HOME='/mnt/lustre/work/eickhoff/esx833/.conda/py-311-pytorch/cache'

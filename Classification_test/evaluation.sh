@@ -10,8 +10,8 @@
 #SBATCH --time=0-23:00             # Allowed runtime in D-HH:MM
 #SBATCH --gres=gpu:1               # (optional) Requesting type and number of GPUs
 #SBATCH --mem=50G                  # Total memory pool for all cores (see also --mem-per-cpu); exceeding this number will cause your job to fail.
-#SBATCH --output=console/mnli_2text_base_prints.out       # File to which STDOUT will be written - make sure this is not on $HOME
-#SBATCH --error=console/mnli_2text_base_errors.err        # File to which STDERR will be written - make sure this is not on $HOME
+#SBATCH --output=console/amazon_prints.out       # File to which STDOUT will be written - make sure this is not on $HOME
+#SBATCH --error=console/amazon_errors.err        # File to which STDERR will be written - make sure this is not on $HOME
 #SBATCH --mail-type=ALL            # Type of email notification- BEGIN,END,FAIL,ALL
 #SBATCH --mail-user=carina.straub@student.uni-tuebingen.de   # Email to which notifications will be sent
 
@@ -28,11 +28,14 @@ ls $WORK # not necessary just here to illustrate that $WORK is available here
 # - set environment variables
 # - determine commandline arguments for `srun` calls
 
-export C_DATASET="stanfordnlp/imdb"
+export C_DATASET="datasets/amazon_ds" #"datasets/amazon_ds" #"stanfordnlp/imdb"
+export C_DATASET_FROM="disk" 
 
-export C_NUM_HIDDEN_LAYERS=3
+export C_NUM_HIDDEN_LAYERS=2
 export C_OUTPUT_FEATURES=2
-export C_MODELS="${WORK}/NLP_project/CoT_training/models/3-model.dat" # "bert-base-uncased" #"${WORK}/NLP_project/CoT_training/models/3-model.dat"
+export C_MODELS="
+yelp_base_15eps yelp_base_mlr0_clr4_3layer_15eps-model.dat
+yelp_CoT_15eps yelp_CoT3_mlr0_clr4_3layer_15eps-model.dat"
 export C_EPISODES=15
 
 # Set Conda environment variables
@@ -43,6 +46,6 @@ source ~/.bashrc
 conda activate $WORK/.conda/py-311-pytorch
 
 # Compute Phase
-srun --export=ALL python3 training_script.py  # srun will automatically pickup the configuration defined via `#SBATCH` and `sbatch` command line arguments
+srun --export=ALL python3 script.py  # srun will automatically pickup the configuration defined via `#SBATCH` and `sbatch` command line arguments
 
 conda deactivate

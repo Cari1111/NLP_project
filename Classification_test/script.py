@@ -8,7 +8,10 @@ from Evaluation import Classification_Evaluation
 DATASET = os.environ.get('C_DATASET')
 print('DATASET:', DATASET)
 
-MODELS = [model.split() for model in os.environ.get('C_DATASET').split('\n')]
+DATASET_FROM = os.environ.get('C_DATASET_FROM')
+print('DATASET_FROM:', DATASET_FROM)
+
+MODELS = [model.split() for model in os.environ.get('C_MODELS').split('\n') if len(model)>0]
 print('MODELS:', MODELS)
 
 NUM_HIDDEN_LAYERS = int(os.environ.get('C_NUM_HIDDEN_LAYERS'))
@@ -24,7 +27,7 @@ class CustomClassifierBERT(BertForSequenceClassification):
         super().__init__(*args, **kwargs)
         self.classifier = CLASSIFIER
 
-dataset = load_dataset(DATASET)
+dataset = load_from_disk(DATASET) if DATASET_FROM == 'disk' else load_dataset(DATASET)
 tok: BertTokenizer = BertTokenizer.from_pretrained("bert-base-uncased")
 
 for name, path in MODELS:
@@ -34,8 +37,8 @@ for name, path in MODELS:
         model=classification_model,
         ds=dataset,
         tokenizer=tok,
-        identifier_str=f'{DATASET}_{name}',
+        identifier_str=f"{DATASET.split('/')[-1]}_{name}",
         label_field='label'
     )
-    print('Test evaluation')
+    print(f'Test evaluation {name}')
     classification_evaluation.evaluate('test')

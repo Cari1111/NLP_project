@@ -1,0 +1,146 @@
+JobId=3027846 JobName=CoT-training
+   UserId=esx833(5205) GroupId=eickhoff(4063) MCS_label=N/A
+   Priority=19096 Nice=0 Account=eickhoff QOS=normal
+   JobState=RUNNING Reason=None Dependency=(null)
+   Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:00 TimeLimit=23:59:00 TimeMin=N/A
+   SubmitTime=2026-10-30T20:38:24 EligibleTime=2026-10-30T20:38:24
+   AccrueTime=2026-10-30T20:38:25
+   StartTime=2026-10-30T22:56:43 EndTime=2026-10-31T22:55:43 Deadline=N/A
+   PreemptEligibleTime=2026-10-30T22:57:43 PreemptTime=None
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-30T22:56:43 Scheduler=Main
+   Partition=a100-galvani AllocNode:Sid=galvani-cn001:776206
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=galvani-cn225
+   BatchHost=galvani-cn225
+   NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=4,mem=50G,node=1,billing=5,gres/gpu=2
+   AllocTRES=cpu=4,mem=50G,node=1,billing=5,gres/gpu=2,gres/gpu:a100=2
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=4 MinMemoryNode=50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/mnt/lustre/work/eickhoff/esx833/NLP_project/CoT_training/CoT_training.sh
+   WorkDir=/mnt/lustre/work/eickhoff/esx833/NLP_project/CoT_training
+   StdErr=/mnt/lustre/work/eickhoff/esx833/NLP_project/CoT_training/encoder2_errors.err
+   StdIn=/dev/null
+   StdOut=/mnt/lustre/work/eickhoff/esx833/NLP_project/CoT_training/encoder2_prints.out
+   TresPerNode=gres/gpu:2
+   TresPerTask=cpu=4
+   MailUser=carina.straub@student.uni-tuebingen.de MailType=INVALID_DEPEND,BEGIN,END,FAIL,REQUEUE,STAGE_OUT
+   
+
+JobId=3027845 JobName=CoT-training
+   UserId=esx833(5205) GroupId=eickhoff(4063) MCS_label=N/A
+   Priority=19099 Nice=0 Account=eickhoff QOS=normal
+   JobState=RUNNING Reason=None Dependency=(null)
+   Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:00 TimeLimit=23:59:00 TimeMin=N/A
+   SubmitTime=2026-10-30T20:38:07 EligibleTime=2026-10-30T20:38:07
+   AccrueTime=2026-10-30T20:38:08
+   StartTime=2026-10-30T22:56:43 EndTime=2026-10-31T22:55:43 Deadline=N/A
+   PreemptEligibleTime=2026-10-30T22:57:43 PreemptTime=None
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-30T22:56:43 Scheduler=Main
+   Partition=a100-galvani AllocNode:Sid=galvani-cn001:776206
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=galvani-cn225
+   BatchHost=galvani-cn225
+   NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=4,mem=50G,node=1,billing=5,gres/gpu=2
+   AllocTRES=cpu=4,mem=50G,node=1,billing=5,gres/gpu=2,gres/gpu:a100=2
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=4 MinMemoryNode=50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/mnt/lustre/work/eickhoff/esx833/NLP_project/CoT_training/CoT_training.sh
+   WorkDir=/mnt/lustre/work/eickhoff/esx833/NLP_project/CoT_training
+   StdErr=/mnt/lustre/work/eickhoff/esx833/NLP_project/CoT_training/encoder2_errors.err
+   StdIn=/dev/null
+   StdOut=/mnt/lustre/work/eickhoff/esx833/NLP_project/CoT_training/encoder2_prints.out
+   TresPerNode=gres/gpu:2
+   TresPerTask=cpu=4
+   MailUser=carina.straub@student.uni-tuebingen.de MailType=INVALID_DEPEND,BEGIN,END,FAIL,REQUEUE,STAGE_OUT
+   
+
+/mnt/lustre/work/eickhoff/esx833/NLP_project/CoT_training
+/mnt/lustre/work/eickhoff/esx833/NLP_project/CoT_training
+Fri Oct 30 22:56:43 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.173.02             Driver Version: 580.173.02     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+Fri Oct 30 22:56:43 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.173.02             Driver Version: 580.173.02     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-PCIE-40GB          On  |   00000000:81:00.0 Off |                    0 |
+| N/A   42C    P0             47W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100-PCIE-40GB          On  |   00000000:A1:00.0 Off |                    0 |
+| N/A   44C    P0             50W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+|   0  NVIDIA A100-PCIE-40GB          On  |   00000000:C1:00.0 Off |                    0 |
+| N/A   43C    P0             48W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100-PCIE-40GB          On  |   00000000:E1:00.0 Off |                    0 |
+| N/A   49C    P0             53W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+NLP_project
+slurm-2302741.out
+slurm-2402009.out
+vscode
+NLP_project
+slurm-2302741.out
+slurm-2402009.out
+vscode
+Device: cuda
+IDENTIFIER_STR: CoT_recursive_tfp0.8_6eps
+Device: cuda
+MASK_PERCENTAGE: 0.4
+IDENTIFIER_STR: CoT_recursive_tfp1_6eps
+TEACHER_FORCING_PERCENTAGE: 0.8
+MASK_PERCENTAGE: 0.4
+EPOCHS: 6
+TEACHER_FORCING_PERCENTAGE: 1.0
+BATCH_SIZE: 1
+EPOCHS: 6
+loaded dataset:  Dataset({
+BATCH_SIZE: 1
+    features: ['source', 'target', 'rationale', 'task', 'type'],
+loaded dataset:  Dataset({
+    num_rows: 7998
+    features: ['source', 'target', 'rationale', 'task', 'type'],
+})
+    num_rows: 7998
+})
+Visible GPUs: 2
+Visible GPUs: 2
+Using GPUs: [0, 1]
+Using GPUs: [0, 1]
