@@ -1,0 +1,50 @@
+{
+  "builder_name": "csv",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "scientific-text-classification",
+  "dataset_size": 90938311,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/knowledgator/Scientific-text-classification@46f76be0a25e6751ab3517be57b22949b00b6480/arxiv/train.csv": {
+      "num_bytes": 53974138,
+      "checksum": null
+    },
+    "hf://datasets/knowledgator/Scientific-text-classification@46f76be0a25e6751ab3517be57b22949b00b6480/pubmed/train.csv": {
+      "num_bytes": 36670219,
+      "checksum": null
+    }
+  },
+  "download_size": 90644357,
+  "features": {
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "label": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "label_idx": {
+      "dtype": "int64",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 181582668,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 90938311,
+      "num_examples": 78631,
+      "dataset_name": "scientific-text-classification"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
