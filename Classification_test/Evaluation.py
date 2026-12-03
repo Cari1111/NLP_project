@@ -19,6 +19,9 @@ class Classification_Evaluation:
     text_field: str = 'text'
     label_field: str = 'label'
 
+    def __post_init__(self):
+        self.model.to(device)
+
     def evaluate(self, split):
         self.model.eval()
         ds_split: Dataset = self.ds[split]

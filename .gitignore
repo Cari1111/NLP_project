@@ -211,3 +211,6 @@ CoT_training/models/*
 *datasets*
 */models/*
 *plots/*
+*console*
+*evaluations*
+*base_model*
